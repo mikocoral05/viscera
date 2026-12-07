@@ -1,6 +1,6 @@
 {
   "name": "viscera",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "A helpful OCR toolkit on top of Tesseract.js with structured presets, metadata, and parser utilities.",
   "main": "index.js",
   "exports": {
@@ -61,8 +61,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "libphonenumber-js": "^1.12.41",
+    "libphonenumber-js": "^1.13.18",
     "tesseract.js": "^6.0.1"
   }
 }
-
