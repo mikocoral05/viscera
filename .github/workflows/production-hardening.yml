@@ -59,6 +59,7 @@ jobs:
         run: |
           npm run typecheck --if-present
           npm run type-check --if-present
+          curl --fail --location --retry 3 https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.1.0/eng.traineddata --output eng.traineddata
           npm test
           npm run build --if-present
           npm pack --dry-run --ignore-scripts
